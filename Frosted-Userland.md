@@ -1,0 +1,12 @@
+#Frosted Userland#
+Frosted Userland is our minimal userland using Binary Flat Format.
+To select which programs you would like to be added to your frosted build, go to the frosted-userland subdirectory of the frosted root directory and run:
+
+    make menuconfig
+
+You can now (de)select individual programs.
+
+If you want to add you own programs to the userland, you will need to add it as an option in both the Makefile in the subdirectory it resides in, as to the Kconfig file in the kconfig subdirectory of the frosted root.
+
+#Share back!#
+If you wrote your userland program, consider sharing it back upstream! Contributing is only a Pull Request away!!!
