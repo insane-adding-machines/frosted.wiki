@@ -14,4 +14,6 @@ You can also select which userland programs will be built. In order to do so, en
 Afterwards, go up one directory to the frosted root again and run `make`.
 
 #Flashing#
-Once the build completed, you can flash to the board with `st-flash write image.bin 0x08000000`
+Once the build completed, you can flash to the board with:
+
+    st-flash write image.bin 0x08000000
