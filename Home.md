@@ -2,5 +2,6 @@ Welcome to the Frosted wiki! Here we will try to provide you with all the inform
 - [Getting started](https://github.com/insane-adding-machines/frosted/wiki/Getting-started)
 - [Running on STM targets](https://github.com/insane-adding-machines/frosted/wiki/Running-on-STM-targets)
 - [Frosted Userland](https://github.com/insane-adding-machines/frosted/wiki/Frosted-Userland)
+- [Newlib hacking](https://github.com/insane-adding-machines/frosted/wiki/Newlib-hacking)
 - [FAQ](https://github.com/insane-adding-machines/frosted/wiki/FAQ)
 
