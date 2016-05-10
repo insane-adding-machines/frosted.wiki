@@ -15,7 +15,7 @@ Now we can build it from the newlib root directory:
 
     ./buildme-frosted.sh
 
-And patch our toolchain installation:
+And patch your toolchain installation:
 
     ./install_to.sh /home/foo/src/arm-frosted-eabi
 
