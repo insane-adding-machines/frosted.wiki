@@ -11,4 +11,4 @@ If you want to add you own programs to the userland, you will need to add it as 
 Writing your program for Frosted is not different than for linux. Do note however that we do not have a full libc nor dynamic loading of libraries! Some libc functions present are just stubs. They will not do a lot..
 
 #Share back!#
-If you wrote your userland program, consider sharing it back upstream! Contributing is only a Pull Request away!!!
+If you wrote your userland program, consider sharing it back upstream! Contributing is only a pull request away!!!
