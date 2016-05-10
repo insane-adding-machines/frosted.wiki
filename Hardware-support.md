@@ -15,4 +15,4 @@ And one with all current build targets:
  * STM32F4
  * STM32F7
 * LPC17XX
- *LPC176[3-9]
+ * LPC176[3-9]
