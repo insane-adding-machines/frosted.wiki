@@ -1,4 +1,4 @@
-#Frosted Userland#
+#Frosted userland#
 Frosted Userland is our minimal userland using Binary Flat Format.
 To select which programs you would like to be added to your Frosted build, go to the frosted-userland subdirectory of the frosted root directory and run:
 
