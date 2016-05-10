@@ -5,7 +5,7 @@ Then clone the newlib repository:
 
     git clone https://github.com/insane-adding-machines/newlib.git
 
-Then enter the newlib root, and then you can add your changes to ./newlib/libc/sys/frosted
+Then enter the newlib root, and then you can add your changes to ./newlib/libc/sys/frosted.
 Once you are done with your changes, if you added any files, we need to make the build system aware, inside ./newlib/libc/sys/frosted you run:
 
     autoconf
