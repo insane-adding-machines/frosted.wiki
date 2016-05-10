@@ -18,5 +18,5 @@ Next run:
     make menuconfig
 
 And select the hardware depending on your target:
-- [QEMU]
+- [QEMU](https://github.com/insane-adding-machines/frosted/wiki/Running-on-QEMU)
 - [STM32](https://github.com/insane-adding-machines/frosted/wiki/Running-on-STM-targets)
