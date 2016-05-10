@@ -1,3 +1,4 @@
+#Hardware support#
 At the moment, only ARM Cortex M0/M3/M4/M7 CPUs are supported.
 
 Here is a list of the platforms that are currently supported:
