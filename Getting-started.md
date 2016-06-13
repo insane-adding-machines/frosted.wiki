@@ -3,6 +3,7 @@
 In order to get started with Frosted you will need a couple things:
 - Frosted ARM toolchain
 - Frosted repository
+- [texanes st-link](https://github.com/texane/stlink) installed in your PATH
 
 Check our [toolchain releases](https://github.com/insane-adding-machines/crosstool-ng/releases) and get the latest one. Extract it and then add the arm-frosted-eabi bin directory to your PATH like:
 
