@@ -26,8 +26,8 @@ from the frosted root directory, and select the hardware depending on your targe
 - [QEMU](https://github.com/insane-adding-machines/frosted/wiki/Running-on-QEMU)
 - [STM32](https://github.com/insane-adding-machines/frosted/wiki/Running-on-STM-targets)
 
-You can also run:
 
+You can also run:
     make menuconfig
 
 from the `frosted-userland` directory in order to select userspace components to include in the final system.
