@@ -14,6 +14,10 @@ Enter the frosted root directory and first off do:
 
     git submodule init && git submodule update
 
+Due to the double presence of the `frosted-headers` repository (kernel and userspace), before attempting to compile the full system you should also enter the `frosted-userland` directory and run
+
+    git submodule init && git submodule update
+
 Next run:
 
     make menuconfig
@@ -21,3 +25,5 @@ Next run:
 And select the hardware depending on your target:
 - [QEMU](https://github.com/insane-adding-machines/frosted/wiki/Running-on-QEMU)
 - [STM32](https://github.com/insane-adding-machines/frosted/wiki/Running-on-STM-targets)
+
+
