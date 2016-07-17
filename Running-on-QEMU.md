@@ -66,11 +66,12 @@ export PATH=`pwd`/qemu-bin/bin:$PATH
 * Execute with qemu
 `make qemu2`
 
-* As alternative: start qemu and wait for the debugger...
+* Debugging the kernel
+   * start qemu in debug mode:
 `make qemu`
 
-
-* From another console run `arm-none-eabi-gdb` and attach to localhost:3333 to start debugging
+   * Start the debugger:
+From another console run `arm-frosted-eabi-gdb` or `arm-none-eabi-gdb` and attach to localhost:3333 to start debugging.
  You can use the following settings in your local .gdbinit script:
 
 ```
