@@ -63,14 +63,19 @@ export PATH=`pwd`/qemu-bin/bin:$PATH
 * Compile frosted
 `make`
 
-* Execute with qemu
+* Run the frosted image on qemu
 `make qemu2`
+
+
+***
+
+
 
 * Debugging the kernel
    * start qemu in debug mode:
 `make qemu`
 
-   * Start the debugger:
+   * start the debugger:
 From another console run `arm-frosted-eabi-gdb` or `arm-none-eabi-gdb` and attach to localhost:3333 to start debugging.
  You can use the following settings in your local .gdbinit script:
 
