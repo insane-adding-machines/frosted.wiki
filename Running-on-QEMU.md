@@ -70,7 +70,7 @@ export PATH=`pwd`/qemu-bin/bin:$PATH
 `make qemu`
 
 
-* From another console run arm-none-eabi-gdb and attach to localhost:3333 to start debugging
+* From another console run `arm-none-eabi-gdb` and attach to localhost:3333 to start debugging
  You can use the following settings in your local .gdbinit script:
 
 ```
