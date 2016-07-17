@@ -52,18 +52,23 @@ export PATH=`pwd`/qemu-bin/bin:$PATH
 ```
 
 * Go back to the frosted directory
+
 `cd frosted`
 
 * Download the example frosted kernel config to kconfig/.config
+
 `wget https://git.io/vKgD8 -O kconfig/.config`
 
 * Download the example frosted-userland config to frosted-userland/kconfig/.config
+
 `wget https://git.io/vKgDR -O frosted-userland/kconfig/.config`
 
 * Compile frosted
+
 `make`
 
 * Run the frosted image on qemu
+
 `make qemu2`
 
 
@@ -73,6 +78,7 @@ export PATH=`pwd`/qemu-bin/bin:$PATH
 
 * Debugging the kernel
    * start qemu in debug mode:
+
 `make qemu`
 
    * start the debugger:
