@@ -16,5 +16,6 @@ And one with all current build targets that have been currently tested:
  * STM32F407 Discovery
  * STM32F429 Discovery
  * STM32F746 Discovery
+ * STM32F746 Nucleo-144
 * LPC17XX
  * Seeed Studio ArchPRO
