@@ -7,12 +7,14 @@ Here is a list of the platforms that are currently supported:
 * STM32 (e.g. ST Discovery boards)
 * LPC17XX (e.g. Seeed studio ArchPRO or early 1768-Mbed boards)
 
-And one with all current build targets:
+And one with all current build targets that have been currently tested:
 
 * LM3S
  * LM3S6965
+ * LM3S "Virtual" - to run on modified qemu
 * STM32
- * STM32F4
- * STM32F7
+ * STM32F407 Discovery
+ * STM32F429 Discovery
+ * STM32F746 Discovery
 * LPC17XX
- * LPC176[3-9]
+ * Seeed Studio ArchPRO
