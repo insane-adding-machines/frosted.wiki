@@ -17,7 +17,7 @@ cd frosted-qemu
 
 ```
 git clone git://github.com/insane-adding-machines/frosted.git
-
+cd frosted/
 git submodule init
 git submodule update
 cd frosted-userland
