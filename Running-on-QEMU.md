@@ -16,8 +16,8 @@ cd frosted-qemu
 * Clone frosted
 
 ```
-git clone git@github.com:insane-adding-machines/frosted.git
-cd frosted
+git clone git://github.com/insane-adding-machines/frosted.git
+
 git submodule init
 git submodule update
 cd frosted-userland
@@ -42,7 +42,7 @@ export PATH=`pwd`/arm-frosted-eabi/bin:$PATH
 * Get insane-adding-machines modified qemu (with lm3s_virtual target 1M Flash, 256K RAM)
 
 ```
-git clone git@github.com:insane-adding-machines/qemu.git
+git clone git://github.com/insane-adding-machines/qemu.git
 cd qemu
 ./configure --prefix=`pwd`/../qemu-bin --target-list=arm-softmmu
 make
@@ -55,7 +55,8 @@ export PATH=`pwd`/qemu-bin/bin:$PATH
 
 `cd frosted`
 
-* Use the example frosted kernel pre-defined config for qemu, included in defconfig
+* Use the example frosted kernel pre-defined config for qemu, included in defconfig:
+
 `make defconfig TARGET=qemunet`
 
 * Download the example frosted-userland config to frosted-userland/kconfig/.config
