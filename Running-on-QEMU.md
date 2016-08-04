@@ -55,9 +55,8 @@ export PATH=`pwd`/qemu-bin/bin:$PATH
 
 `cd frosted`
 
-* Download the example frosted kernel config to kconfig/.config
-
-`wget https://git.io/vKgD8 -O kconfig/.config`
+* Use the example frosted kernel pre-defined config for qemu, included in defconfig
+`make defconfig TARGET=qemunet`
 
 * Download the example frosted-userland config to frosted-userland/kconfig/.config
 
@@ -69,7 +68,11 @@ export PATH=`pwd`/qemu-bin/bin:$PATH
 
 * Run the frosted image on qemu
 
-`make qemu2`
+`make qemu`
+
+* If you want to enable tun/tap connectivity, run the "net" version (requires root)
+
+`make qemunet`
 
 
 ***
@@ -79,7 +82,11 @@ export PATH=`pwd`/qemu-bin/bin:$PATH
 * Debugging the kernel
    * start qemu in debug mode:
 
-`make qemu`
+`make qemudbg`
+
+or, for the net version:
+
+`make qemunetdbg`
 
    * start the debugger:
 From another console run `arm-frosted-eabi-gdb` or `arm-none-eabi-gdb` and attach to localhost:3333 to start debugging.
