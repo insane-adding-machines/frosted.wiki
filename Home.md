@@ -5,5 +5,6 @@ Welcome to the Frosted wiki! Here we will try to provide you with all the inform
 - [Hardware support](https://github.com/insane-adding-machines/frosted/wiki/Hardware-support)
 - [Frosted userland](https://github.com/insane-adding-machines/frosted/wiki/Frosted-Userland)
 - [Newlib hacking](https://github.com/insane-adding-machines/frosted/wiki/Newlib-hacking)
+- [Kernel hacking](https://github.com/insane-adding-machines/frosted/wiki/Kernel-hacking)
 - [FAQ](https://github.com/insane-adding-machines/frosted/wiki/FAQ)
 
