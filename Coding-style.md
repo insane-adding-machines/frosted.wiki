@@ -52,6 +52,11 @@ autocmd BufWritePost *.\(c\|h\) :silent !clang-format -i '%'
 ```
 and whenever you save the file you are currently editing it will get formatted by clang-format.
 
+To temporarily disable clang-format on save:
+```
+autocmd! BufWritePost *.\(c\|h\)
+```
+
 ### Be Warned!
 At the time being clang-format along with the supplied configuration file can *only* be used in the *frosted*, *frosted-userland* and *frosted-headers* repositories so no clang-format on other submodules (unicore-mx) or repositories (newlib).
 
