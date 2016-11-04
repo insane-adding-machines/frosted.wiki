@@ -26,4 +26,33 @@ Please follow the following rules when coding in kernel:
 ### 4. Functions flow
 1. Functions must have a single exit point, especially when they do malloc/free or lock/unlock operations. This might require the use of the `goto` keyword, which has been discouraged by certain literature, but it's perfectly OK to use.
 
+## Enforcing code style
+To not have to worry about the indentation and code arrangement defined for Frosted :snowman: you can simply use clang-format with this configuration file: 
+```
+---
+Language:       Cpp
+BasedOnStyle:   LLVM
+Standard:       Cpp11
+UseTab:         Never
+IndentWidth:    4
+AllowShortFunctionsOnASingleLine: false
+AllowShortLoopsOnASingleLine: true
+BreakBeforeBraces: Linux
+ColumnLimit: 80
+KeepEmptyLinesAtTheStartOfBlocks: false
+SortIncludes: false
+...
+```
+
+Just copy the content above in a file called `.clang-format` and place it into Frosted root directory, you can now use clang-format by executing `clang-format -i frosted-filename` to automagically format and reflow your code to adhere to our standards.
+
+If you use Vim (you're awesome :+1: ) you can simply add this little snippet to your .vimrc:
+```
+autocmd BufWritePost *.\(c\|h\) :silent !clang-format -i '%'
+```
+and whenever you save the file you are currently editing it will get formatted by clang-format.
+
+### Be Warned!
+At the time being clang-format along with the supplied configuration file can *only* be used in the *frosted*, *frosted-userland* and *frosted-headers* repositories so no clang-format on other submodules (unicore-mx) or repositories (newlib).
+
 _more to come..._
