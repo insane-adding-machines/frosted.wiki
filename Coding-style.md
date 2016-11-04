@@ -54,7 +54,7 @@ and whenever you save the file you are currently editing it will get formatted b
 
 To temporarily disable clang-format on save:
 ```
-autocmd! BufWritePost *.\(c\|h\)
+:autocmd! BufWritePost *.\(c\|h\)
 ```
 
 ### Be Warned!
