@@ -1,9 +1,13 @@
 #Getting started#
 
+- Automated dev env setup:
+  - `. scripts/frosted-dev-env` for boards dev env.
+  - `. scripts/frosted-qemu-env` for QEMU dev env.
+
 In order to get started with Frosted you will need a couple things:
 - Frosted ARM toolchain
 - Frosted repository
-- [texanes st-link](https://github.com/texane/stlink) installed in your PATH
+- [texanes st-link](https://github.com/texane/stlink) installed in your PATH (only for boards, not QEMU)
 
 Check our [toolchain releases](https://github.com/insane-adding-machines/crosstool-ng/releases) and get the latest one. Extract it and then add the arm-frosted-eabi bin directory to your PATH like:
 
