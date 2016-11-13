@@ -5,7 +5,7 @@
 Pre-defined configuration files exist for most popular evaluation board.
 If your board has a corresponding kernel configuration file under `defconfig/`, you can import it to the current configuration. E.g. to configure frosted for a STM32F407 Discovery evaluation board, type:
 
-`make defconfig TARGET=stm32f407`
+`make defconfig TARGET=stm32f407-discovery`
 
 ##Kernel Configuration##
 
