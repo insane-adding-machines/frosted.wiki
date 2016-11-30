@@ -6,54 +6,17 @@ The requirements to test frosted on synthetic target are:
 
 How to run the QEMU example synthetic target:
 
-* Create a working directory for your synthetic frosted
-
-```
-mkdir frosted-qemu
-cd frosted-qemu
-```
-
 * Clone frosted
 
 ```
 git clone git://github.com/insane-adding-machines/frosted.git
-cd frosted/
-git submodule init
-git submodule update
-cd frosted-userland
-git submodule init
-git submodule update
-cd ../..
 ```
 
-* get the latest toolchain
+* Run QEMU environment setup script by sourcing it, required to have changes to $PATH apply after termination of the script (will install dependencies to ~/frosted-qemu)
 
 ```
-wget https://github.com/insane-adding-machines/crosstool-ng/releases/download/v16.07.003/arm-frosted-eabi-5.3.0_16.07.003.tar.bz2
-tar xjf arm-frosted-eabi-5.3.0_16.07.003.tar.bz2
-export PATH=`pwd`/arm-frosted-eabi/bin:$PATH
+. scripts/frosted-qemu-setup
 ```
-
-* Ensure that pre-requisites to compile qemu are in place. On a debian system this is:
-
-`apt-get build-dep qemu`
-
-
-* Get insane-adding-machines modified qemu (with lm3s_virtual target 1M Flash, 256K RAM)
-
-```
-git clone git://github.com/insane-adding-machines/qemu.git
-cd qemu
-./configure --prefix=`pwd`/../qemu-bin --target-list=arm-softmmu
-make
-make install
-cd ..
-export PATH=`pwd`/qemu-bin/bin:$PATH
-```
-
-* Go back to the frosted directory
-
-`cd frosted`
 
 * Use the example frosted kernel pre-defined config for qemu, included in defconfig:
 
@@ -71,14 +34,20 @@ export PATH=`pwd`/qemu-bin/bin:$PATH
 
 `make qemu`
 
-* If you want to enable tun/tap connectivity, run the "net" version (requires root)
+* If you want to enable tun/tap connectivity, run the "net" version
 
 `make qemunet`
 
 
 ***
 
+* Host networking setup example using bridge-utils
 
+```
+brctl addbr br0
+brctl addif br0 eth0
+ifconfig br0 192.168.20.1 netmask 255.255.255.0 broadcast 192.168.20.255
+```
 
 * Debugging the kernel
    * start qemu in debug mode:
