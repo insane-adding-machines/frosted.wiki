@@ -8,15 +8,11 @@ How to run the QEMU example synthetic target:
 
 * Clone frosted
 
-```
-git clone git://github.com/insane-adding-machines/frosted.git
-```
+`git clone git://github.com/insane-adding-machines/frosted.git`
 
 * Run QEMU environment setup script by sourcing it, required to have changes to $PATH apply after termination of the script (will install dependencies to ~/frosted-qemu)
 
-```
-. scripts/frosted-qemu-setup
-```
+`. scripts/frosted-qemu-setup`
 
 * Use the example frosted kernel pre-defined config for qemu, included in defconfig:
 
