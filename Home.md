@@ -5,6 +5,7 @@ Welcome to the Frosted wiki! Here we will try to provide you with all the inform
 - [Running on Target](https://github.com/insane-adding-machines/frosted/wiki/Running-on-STM-targets)
 - [Hardware support](https://github.com/insane-adding-machines/frosted/wiki/Hardware-support)
 - [Frosted userland](https://github.com/insane-adding-machines/frosted/wiki/Frosted-Userland)
+- [MicroPython](https://github.com/insane-adding-machines/frosted/wiki/MicroPython)
 - [Newlib hacking](https://github.com/insane-adding-machines/frosted/wiki/Newlib-hacking)
 - [Kernel hacking](https://github.com/insane-adding-machines/frosted/wiki/Kernel-hacking)
 - [FAQ](https://github.com/insane-adding-machines/frosted/wiki/FAQ)
