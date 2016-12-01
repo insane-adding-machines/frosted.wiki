@@ -37,7 +37,7 @@ How to run the QEMU example synthetic target:
 
 ***
 
-* Host networking setup example using bridge-utils
+* Host networking setup example using bridge-utils (if you just want host-qemu networking you do not need to add eth0 (or any other interface) to br0)
 
 ```
 brctl addbr br0
