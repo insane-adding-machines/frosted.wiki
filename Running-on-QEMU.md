@@ -41,15 +41,18 @@ Configure your host machine to have an IP address in the same range as the frost
 
 If everything is configured properly, you should be able to ping frosted at 192.168.2.150
 
-## Enable NAT in network support
+### Enable NAT with network support ###
 
-To allow your frosted virtual machine to access the Internet using NAT, allow forwarding on the host machine. For example, if your frosted VM address is 192.168.2.150, and the device your host uses to access the Internet is labeled eth0, do:
+To allow your frosted virtual machine to access the Internet using NAT, allow forwarding on the host machine. For example, if your frosted VM address is 192.168.20.150, and the device your host uses to access the Internet is labeled eth0, do:
 `echo 1 | sudo tee /proc/sys/net/ipv4/ip_forward`
 
 Add a MASQUERADE rule to your host firewall to change the source address for frosted traffic:
-`sudo iptables -t nat -A POSTROUTING -s 192.168.2.150/32 -o eth0 -j MASQUERADE`
+`sudo iptables -t nat -A POSTROUTING -s 192.168.20.150/32 -o eth0 -j MASQUERADE`
 
-## Enable bridged networking (experimental)
+Run the virtual machine as in the example above, using
+`make qemunet`
+
+### Enable bridged networking (experimental) ###
 
 * Host networking setup example using bridge-utils
 
@@ -59,9 +62,9 @@ brctl addif br0 eth0
 ifconfig br0 192.168.20.1 netmask 255.255.255.0 broadcast 192.168.20.255
 ```
 
-run `make qemubridge`
+Run the VM using `make qemubridge`
 
-## Debug targets
+## Debug targets ##
 
 * Debugging the kernel
    * start qemu in debug mode:
