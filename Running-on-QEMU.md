@@ -30,14 +30,28 @@ How to run the QEMU example synthetic target:
 
 `make qemu`
 
+## Network Support ##
+
 * If you want to enable tun/tap connectivity, run the "net" version
 
 `make qemunet`
 
+This target will create a frosted-to-host networking device (called frost0 on host).
+Configure your host machine to have an IP address in the same range as the frosted VM. For example, assuming that the address configured on frosted eth0 device is 192.168.2.150, set up the frost0 interface on the host machine to be 192.168.2.1 with netmask 255.255.255.0.
 
-***
+If everything is configured properly, you should be able to ping frosted at 192.168.2.150
 
-* Host networking setup example using bridge-utils (if you just want host-qemu networking you do not need to add eth0 (or any other interface) to br0)
+## Enable NAT in network support
+
+To allow your frosted virtual machine to access the Internet using NAT, allow forwarding on the host machine. For example, if your frosted VM address is 192.168.2.150, and the device your host uses to access the Internet is labeled eth0, do:
+`echo 1 | sudo tee /proc/sys/net/ipv4/ip_forward`
+
+Add a MASQUERADE rule to your host firewall to change the source address for frosted traffic:
+`sudo iptables -t nat -A POSTROUTING -s 192.168.2.150/32 -o eth0 -j MASQUERADE`
+
+## Enable bridged networking (experimental)
+
+* Host networking setup example using bridge-utils
 
 ```
 brctl addbr br0
@@ -45,14 +59,22 @@ brctl addif br0 eth0
 ifconfig br0 192.168.20.1 netmask 255.255.255.0 broadcast 192.168.20.255
 ```
 
+run `make qemubridge`
+
+## Debug targets
+
 * Debugging the kernel
    * start qemu in debug mode:
 
 `make qemudbg`
 
-or, for the net version:
+for the net version:
 
 `make qemunetdbg`
+
+for the bridge version:
+
+`make qemunetbridge`
 
    * start the debugger:
 From another console run `arm-frosted-eabi-gdb` or `arm-none-eabi-gdb` and attach to localhost:3333 to start debugging.
