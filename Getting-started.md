@@ -13,6 +13,8 @@ Check our [toolchain releases](https://github.com/insane-adding-machines/crossto
 
     export PATH=$PATH:/home/user/arm-frosted-eabi/bin
 
+Precompiled arm-frosted-eabi (by Jenkins): <http://archive.trexotech.com:8081/>
+
 Then clone the [Frosted GitHub repository](https://github.com/insane-adding-machines/frosted).
 Enter the frosted root directory and first off do:
 
