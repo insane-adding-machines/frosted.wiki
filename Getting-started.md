@@ -11,7 +11,7 @@ In order to get started with Frosted you will need a couple things:
 
 Check our [toolchain releases](https://github.com/insane-adding-machines/crosstool-ng/releases) and get the latest one. Extract it and then add the arm-frosted-eabi bin directory to your PATH like:
 
-    export PATH=$PATH:/home/user/arm-frosted-eabi/bin
+    export PATH=$PATH:/home/user/frosted-dev/arm-frosted-eabi/bin
 
 Precompiled arm-frosted-eabi (by Jenkins): <http://archive.trexotech.com:8081/>
 
