@@ -30,6 +30,7 @@ from the frosted root directory, and select the hardware depending on your targe
 
 
 You can also run:
+
     make menuconfig
 
 from the `frosted-userland` directory in order to select userspace components to include in the final system.
