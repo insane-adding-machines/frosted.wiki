@@ -1,6 +1,6 @@
 ## Getting started ##
 
-- Automated dev env setup:
+- Automated dev env setup: (using bash and Debian-based distro specifics)
   - `. scripts/frosted-dev-env` for boards dev env.
   - `. scripts/frosted-qemu-env` for QEMU dev env.
 
