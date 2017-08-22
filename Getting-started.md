@@ -1,4 +1,4 @@
-#Getting started#
+# Getting started #
 
 - Automated dev env setup:
   - `. scripts/frosted-dev-env` for boards dev env.
@@ -18,11 +18,7 @@ Precompiled arm-frosted-eabi (by Jenkins): <http://archive.trexotech.com:8081/>
 Then clone the [Frosted GitHub repository](https://github.com/insane-adding-machines/frosted).
 Enter the frosted root directory and first off do:
 
-    git submodule update --init
-
-Due to the double presence of the `frosted-headers` repository (kernel and userspace), before attempting to compile the full system you should also enter the `frosted-userland` directory and run:
-
-    git submodule update --init
+    git submodule update --init --recursive
 
 Next run:
 
