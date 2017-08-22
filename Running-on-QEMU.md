@@ -10,7 +10,7 @@ How to run the QEMU example synthetic target:
 
 `git clone git://github.com/insane-adding-machines/frosted.git`
 
-* Run QEMU environment setup script by sourcing it, required to have changes to $PATH apply after termination of the script (will install dependencies to ~/frosted-qemu)
+* Run QEMU environment setup script by sourcing it, required to have changes to $PATH apply after termination of the script (will install dependencies to ~/frosted-qemu). Note: this is a bash script, and includes Debian-based distro specific commands. You can however use this script as a guide as to what you need to do to get things working.
 
 `. scripts/frosted-qemu-setup`
 
