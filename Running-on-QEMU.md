@@ -1,4 +1,4 @@
-#Running on QEMU#
+# Running on QEMU #
 
 The requirements to test frosted on synthetic target are:
 
