@@ -1,4 +1,4 @@
-# Getting started #
+## Getting started ##
 
 - Automated dev env setup:
   - `. scripts/frosted-dev-env` for boards dev env.
