@@ -9,7 +9,7 @@ In order to get started with Frosted you will need a couple things:
 - Frosted repository
 - [texanes st-link](https://github.com/texane/stlink) installed in your PATH (only for boards, not QEMU)
 
-Check our [toolchain releases](https://github.com/insane-adding-machines/crosstool-ng/releases) and get the latest one. Extract it and then add the arm-frosted-eabi bin directory to your PATH like:
+Check our [toolchain releases](https://archive.trexotech.com/frosted/) and get the latest one. Extract it and then add the arm-frosted-eabi bin directory to your PATH like:
 
     export PATH=$PATH:/home/user/frosted-dev/arm-frosted-eabi/bin
 
