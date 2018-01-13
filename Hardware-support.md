@@ -6,7 +6,7 @@ Here is a list of the platforms that are currently supported:
 * LM3S (e.g. qemu-system-arm or TI stellaris)
 * STM32 (e.g. ST Discovery boards)
 * LPC17XX (e.g. Seeed studio ArchPRO or early 1768-Mbed boards)
-* NRF51 (e.g. BleNano)
+* NRF51/NRF52 (e.g. BleNano)
 
 And one with all current build targets that have been currently tested:
 
