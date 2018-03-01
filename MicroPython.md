@@ -1,4 +1,11 @@
-#MicroPython#
+# Micropython
+
+Micropython is a lightweight, efficient, open source python 3 implementation by George Robotics Limited.
+
+The advantages of running micropython on frosted include:
+ - pthread support (via _thread)
+ - socket support (unix and tcp/ip sockets)
+ - poll
 
 To run MicroPython on Frosted first you need to clone our MicroPython repository
 
